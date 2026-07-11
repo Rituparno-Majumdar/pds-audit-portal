@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "pds-audit-portal"
+version = "0.1.0"
+description = "Public Distribution System ration card and allocation audit engine"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pds-audit = "pds_audit.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
